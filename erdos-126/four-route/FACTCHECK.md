@@ -30,3 +30,28 @@ Selected checks and revision notes for Version 2. The original review used AI re
 The optional new references by Schoenberg (1938), Bombieri–Pila and Győry–Sárközy–Stewart were not needed for the accepted comparisons. The revised text retains the existing Schoenberg citation for the Hilbert-distance fact, the Heath-Brown and Salberger citations for the determinant comparison, and limits its number-theoretic topic to sums.
 
 At archive commit 158bfe26a3c13309613fe997f6f622f4ef3a5c17, the README reports the benchmark Comparator checks under Lean 4.27.0 and describes the later import and toolchain changes. The pinned Comparator configuration imports just the eighth-root proof. The other three modules form the alternate Lake library. The Fable verifier’s source replay used Lean 4.28.0 and reported the standard axioms for all four root and quantitative declarations. The referee also printed the axioms from the compiled modules. [README](https://github.com/tadamcz/erdos126/tree/158bfe26a3c13309613fe997f6f622f4ef3a5c17) · [Formalization metadata](https://github.com/tadamcz/erdos126/blob/158bfe26a3c13309613fe997f6f622f4ef3a5c17/formalization.yaml#L74-L81)
+
+The Fable source replay can be reproduced from this v2 directory with an already-built 4.28.0 Mathlib dependency tree. The command streams each module and its axiom queries to Lean on standard input and writes nothing to the Lean checkout.
+
+~~~bash
+set -eo pipefail
+archive="${ERDOS126_CHECKOUT:?Set ERDOS126_CHECKOUT to the absolute path of the built archive at 158bfe26}"
+lean="$HOME/.elan/toolchains/leanprover--lean4---v4.28.0/bin/lean"
+paths=
+for package in Cli batteries Qq aesop proofwidgets importGraph LeanSearchClient plausible mathlib; do
+  paths="${paths:+$paths:}$archive/.lake/packages/$package/.lake/build/lib/lean"
+done
+while read -r module theorem; do
+  {
+    cat "$archive/Erdos126/Resolutions/$module.lean"
+    printf '\n#print axioms Erdos126.erdos_126\n#print axioms %s\n' "$theorem"
+  } | LEAN_PATH="$paths" "$lean" --stdin
+done <<'MODULES'
+Erdos126_104usd_15h Erdos126Arithmetic.quadraticBound
+Erdos126_132usd_25h E126.positive_card_bound
+Erdos126_133usd_17h Erdos126GlobalPolynomial.card_polynomial
+Erdos126_81usd_13h Erdos126Adelic.restricted_product_cubic_bound
+MODULES
+~~~
+
+This round ran the command against the pinned checkout. All four modules elaborated successfully and all eight printed declarations depended only on `propext`, `Classical.choice` and `Quot.sound`. The Lean checkout status was clean afterward.
