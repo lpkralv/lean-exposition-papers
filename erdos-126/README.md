@@ -9,3 +9,5 @@ How many different primes must divide the pairwise sums of a set of distinct non
 - [The fifth-root bound](n-fifth/v2/exposition.md)
 
 The [statement ledger](four-route/REUSE.md) identifies the parts the comparison takes from each note.
+
+Production notes and known issues accompany [the comparison](four-route/ISSUES.md), [square-root](n-half/v2/ISSUES.md), [eighth-root](n-eighth/v2/ISSUES.md) and [fifth-root](n-fifth/v2/ISSUES.md) papers.
