@@ -1,48 +1,59 @@
 # Reading Lean proofs
 
-How does a formal proof become a paper someone can learn from? These **19 expositions and one retired draft** show what worked and what the checks missed. Each title opens a reading guide with the writing process, the most instructive passage and known problems.
+These **19 expositions and one retired draft** are ranked by how complete the explanation is and how much evidence supports its correctness. Start with [the column of Pascal’s triangle that controls a limit](oeis/a386660/v2/README.md). Each title opens a short guide to the paper, the passage worth reading first and the process that produced it.
 
-**All these texts predate [Lean Exposition 1.0.0](https://github.com/lpkralv/lean-exposition).** The numbers on the papers identify manuscript revisions. Some were rewritten by hand. The [comparison with 1.0.0](SKILL-COMPARISON.md) distinguishes new checks from demonstrated corrections. We have no before-and-after trial of the released skill on these papers.
+## How to read the ranking
 
-**Read the warnings first.** Version 5 contains three errors. Version 6 has an unresolved technical review. Version 7 has unfinished credits. The VP series has gaps in verification and the retired rewrite stopped during review. Lean checks formal statements. AI readers reviewed the prose. These are historical examples without human peer review.
+An unresolved mathematical error weighs most heavily. Next come gaps in the argument, checks that covered an earlier draft and missing source evidence. Among papers with similar review histories, a worked example that someone checked independently or a successful comparison of the revised statements puts a paper higher. A conditional theorem can rank highly if the paper explains its assumptions and proves what it promises.
 
-## Three places to start
+The order within each group is an editorial judgment. Neighboring ranks are close. Lean checked the formal arguments. AI readers reviewed the prose, and none of these expositions has had human peer review. Open the review notes before relying on a claim.
 
-- [A column of Pascal’s triangle](oeis/a386660/v2/README.md) shows why solving a single crossing problem determines a growth rate.
-- [The tensor alternative, Version 4](tensor-distances/v4/README.md) works through a pair of cuts before asking the reader to follow the general proof.
-- [Networks are sums of thin trees](vp-vnp/thin-trees/README.md) follows one word through a complicated routing argument.
+## 1–9 · Strongest evidence for the revised explanations
 
-## VP ≠ VNP over every field
+These nine Version 2 papers went through mathematical and editorial review followed by targeted checks. The records do not show a repeat of the entire panel on the final copies.
 
-The [six-paper guide](vp-vnp/README.md) follows both branches of the proof and distinguishes a related bound from the one the argument uses. It includes a separate [retired rewrite and its 37 review findings](vp-vnp/flat-lower-attempt/README.md). The four tensor manuscripts below revisit the theorem at the fork.
+| Rank | Paper and reading guide | Why it ranks here | Review notes |
+| ---: | --- | --- | --- |
+| 1 | [OEIS A386660 · Pascal’s triangle](oeis/a386660/v2/README.md) | The revision fixes the entropy argument at the endpoints. A separate calculation reproduced all 19 lines of the example. | [Numerical check and source limits](oeis/a386660/v2/ISSUES.md) |
+| 2 | [Erdős 126 · eighth-root bound](erdos-126/n-eighth/v2/README.md) | Reviewers checked ten statement blocks, the corrected prime weight and the arithmetic behind the pruning argument. Access to an informal account was incomplete. | [Corrections and checks](erdos-126/n-eighth/v2/ISSUES.md) |
+| 3 | [Erdős 126 · square-root bound](erdos-126/n-half/v2/README.md) | All eleven statement blocks matched after editing. A separate calculation reproduced the numerical comparisons. Some related accounts were inaccessible. | [Scope and sources](erdos-126/n-half/v2/ISSUES.md) |
+| 4 | [Erdős 74 · four colours](erdos-74/primary/v2/README.md) | The revision restores a height hypothesis and makes the quantifier order explicit. The comparison with an earlier sketch relies on a project record. | [Hypotheses and attribution](erdos-74/primary/v2/ISSUES.md) |
+| 5 | [Erdős 18 · divisors of a factorial](erdos-18/primary/v2/README.md) | The revision separates the bound on the number of terms from the majority argument. The historical account still relies on a secondary source for one earlier bound. | [Proof and history](erdos-18/primary/v2/ISSUES.md) |
+| 6 | [Finite congruence lattices](universal-algebra/finite-congruence-lattices/v2/README.md) | The finite-set hypothesis is explicit. The match between the published and formal statements rests on the earlier comparison. | [Formal correspondence](universal-algebra/finite-congruence-lattices/v2/ISSUES.md) |
+| 7 | [Erdős 1 · distinct subset sums](erdos-1/primary/v2/README.md) | The corrected example explains why the collision occurs at 16 and why 2 behaves differently. Questions about priority and proof identity remain. | [Example and priority](erdos-1/primary/v2/ISSUES.md) |
+| 8 | [Erdős 126 · fifth-root bound](erdos-126/n-fifth/v2/README.md) | The determinant example and theorem reference were corrected. The original printed source of a stronger formulation remains unverified. | [Example and sources](erdos-126/n-fifth/v2/ISSUES.md) |
+| 9 | [Erdős 126 · four proofs side by side](erdos-126/four-route/README.md) | All 40 reused statements matched. The comparison adds connecting arguments beyond what those checks cover. | [Reuse and its limits](erdos-126/four-route/ISSUES.md) |
 
-## Nine earlier expositions
+## 10–13 · Substantial checks with gaps in final review
 
-Start with Pascal’s triangle. An entropy bound and a modulus compete to control each column. One well-chosen column gives the exponential growth rate of the row.
+| Rank | Paper and reading guide | Why it ranks here | Review notes |
+| ---: | --- | --- | --- |
+| 10 | [VP ≠ VNP · flat lower bound](vp-vnp/flat-lower/README.md) | Review addressed the empty-set case and the direction of the bound. Series edits came later. This is a side result with a useful account of the shared construction. | [Scope and edits](vp-vnp/flat-lower/ISSUES.md) |
+| 11 | [VP ≠ VNP · flat rate bound](vp-vnp/flat-rate/README.md) | The estimate on the main proof path states the flatness assumption. It relies on the preceding companion for detail. The review predates the series edits. | [Dependencies](vp-vnp/flat-rate/ISSUES.md) |
+| 12 | [Tensor distances · Version 4](tensor-distances/v4/README.md) | The worked crossing and midpoint calculation is especially clear. The third accuracy pass found no new errors after corrections. A full technical review of this version is missing. | [Accuracy rounds](tensor-distances/v4/ISSUES.md) |
+| 13 | [VP ≠ VNP · every field is flat or contracting](vp-vnp/field-alternative/README.md) | The final spot-check caught the missing normalization in the abstract. The corrected short paper still takes several geometric inputs from the source. | [Corrections and qualifications](vp-vnp/field-alternative/ISSUES.md) |
 
-| Paper | What to look for | Production and known issues |
-| --- | --- | --- |
-| [OEIS A386660](oeis/a386660/v2/README.md) | The column that controls a limit | [Version 2](oeis/a386660/v2/ISSUES.md) |
-| [Finite congruence lattices](universal-algebra/finite-congruence-lattices/v2/README.md) | How paths encode congruences | [Version 2](universal-algebra/finite-congruence-lattices/v2/ISSUES.md) |
-| [Erdős 1](erdos-1/primary/v2/README.md) | Distinct subset sums with a small largest element | [Version 2](erdos-1/primary/v2/ISSUES.md) |
-| [Erdős 18](erdos-18/primary/v2/README.md) | Sums of distinct divisors of a factorial | [Version 2](erdos-18/primary/v2/ISSUES.md) |
-| [Erdős 74](erdos-74/primary/v2/README.md) | The four-colour argument | [Version 2](erdos-74/primary/v2/ISSUES.md) |
-| [Erdős 126, four proofs](erdos-126/four-route/README.md) | Four routes to bounds on the primes dividing pairwise sums | [Version 2](erdos-126/four-route/ISSUES.md) |
-| [Square-root bound](erdos-126/n-half/v2/README.md) | First companion paper | [Version 2](erdos-126/n-half/v2/ISSUES.md) |
-| [Eighth-root bound](erdos-126/n-eighth/v2/README.md) | Second companion paper | [Version 2](erdos-126/n-eighth/v2/ISSUES.md) |
-| [Fifth-root bound](erdos-126/n-fifth/v2/README.md) | Third companion paper | [Version 2](erdos-126/n-fifth/v2/ISSUES.md) |
+## 14–18 · Further verification or explanation needed
 
-“Version 2” means the revised manuscript of each paper. Each issue page identifies the earlier process that produced it. The [Erdős 126 guide](erdos-126/README.md) links the shared statements.
+| Rank | Paper and reading guide | Why it ranks here | Review notes |
+| ---: | --- | --- | --- |
+| 14 | [VP ≠ VNP · Poincaré inequality for prices](vp-vnp/poincare/README.md) | Revision 5 fixes the dependency and proof-route errors. The extension to all heights is argued in prose. Source verification remains incomplete. | [Coverage and repairs](vp-vnp/poincare/ISSUES.md) |
+| 15 | [VP ≠ VNP · thin trees](vp-vnp/thin-trees/README.md) | Following one word makes the routing argument unusually accessible. Three mathematical repairs await a final check, and most external citation rows remain unverified. | [Conditions and sources](vp-vnp/thin-trees/ISSUES.md) |
+| 16 | [VP ≠ VNP · contracting case](vp-vnp/contracting/README.md) | The revision addresses four mathematical problems, including the common threshold and the size bound. The combined argument still needs scrutiny. | [Repairs and scope](vp-vnp/contracting/ISSUES.md) |
+| 17 | [Tensor distances · Version 7](tensor-distances/v7/README.md) | Internal checks passed. Two steps need fuller explanations, credits are unfinished and no independent publication review is recorded. | [Benchmark limits](tensor-distances/v7/ISSUES.md) |
+| 18 | [Tensor distances · Version 6](tensor-distances/v6/README.md) | Technical review stopped on an earlier draft. Only local checks cover the latest repairs. The remaining proof and source questions are listed alongside the paper. | [Open review](tensor-distances/v6/ISSUES.md) |
 
-## Four accounts of the tensor theorem
+## 19–20 · Read the warnings first
 
-| Manuscript | How it was made | Start here |
-| --- | --- | --- |
-| [4. Flatness or contraction over an arbitrary field](tensor-distances/v4/README.md) | A writer used the strategy prompt by hand | [Accuracy checks and remaining questions](tensor-distances/v4/ISSUES.md) |
-| [5. A flatness alternative for tensor prices](tensor-distances/v5/README.md) | First automatic run in this comparison | [Three corrections to read first](tensor-distances/v5/ISSUES.md) |
-| [6. Wire prices](tensor-distances/v6/README.md) | Automatic run followed by substantial revisions | [Open review and changes since then](tensor-distances/v6/ISSUES.md) |
-| [7. A dichotomy for tensor spectral distances](tensor-distances/v7/README.md) | A separate benchmark run | [Checks, credits and reader requests](tensor-distances/v7/ISSUES.md) |
+| Rank | Paper and reading guide | Why it ranks here | Review notes |
+| ---: | --- | --- | --- |
+| 19 | [Tensor distances · Version 5](tensor-distances/v5/README.md) | **Three incorrect explanations remain in the text.** They concern equal sizes, finite bounds and translation invariance. | [Read the three corrections](tensor-distances/v5/ISSUES.md) |
+| 20 | [VP ≠ VNP · retired flat lower-bound rewrite](vp-vnp/flat-lower-attempt/README.md) | **Unfinished draft.** A check raised 37 findings before reversions. Review stopped. Use the series edition at rank 10 for the argument. | [Why the rewrite stopped](vp-vnp/flat-lower-attempt/ISSUES.md) |
 
-[Compare the four explanations](tensor-distances/README.md) or [see which problems Lean Exposition addresses](SKILL-COMPARISON.md). Each paper appears in its latest saved form. Links into the old private archive point to copies here. The review notes sit alongside the manuscripts so that later corrections remain visible.
+## Compare the methods
 
-The mathematical results belong to the authors and projects credited in the source material. For another example, see [the Casimir exposition, Version 2](https://doi.org/10.5281/zenodo.24619939). To report a correction, open a GitHub issue with the paper title, section and claim.
+All these manuscripts predate [Lean Exposition 1.0.0](https://github.com/lpkralv/lean-exposition). The version numbers identify manuscripts. [What the current skill checks](SKILL-COMPARISON.md) distinguishes software changes from corrections actually made to each paper. We have no rerun demonstrating that 1.0.0 would improve a particular paper.
+
+Follow the [six VP ≠ VNP companions](vp-vnp/README.md) in proof order, compare [four accounts of the tensor theorem](tensor-distances/README.md) or trace [the four approaches to Erdős 126](erdos-126/README.md). For another worked example, see [the Casimir exposition, Version 2](https://doi.org/10.5281/zenodo.24619939).
+
+The mathematical results belong to the authors and projects credited in the source material. To report an error, please open an issue with the paper title, section and claim.
