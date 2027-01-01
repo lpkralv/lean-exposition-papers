@@ -1,10 +1,10 @@
 # Which problems does Lean Exposition address?
 
-This comparison uses the [1.0.0 release candidate, c3160ab](https://github.com/lpkralv/lean-exposition/tree/c3160ab88f211a71f275547e837fd05316e53b9e). No public version was available when we prepared these notes on 28 December 2026. The numbers 2 and 4 through 7 identify manuscripts. None identifies a plugin release.
+This comparison uses the [Lean Exposition 1.0.0 snapshot, c3160ab](https://github.com/lpkralv/lean-exposition/tree/c3160ab88f211a71f275547e837fd05316e53b9e). All examples here predate that snapshot, including the six VP ≠ VNP companions and the retired draft. The numbers 2 and 4 through 7 identify manuscripts. None identifies a plugin release.
 
-A repair in a manuscript tells you what to read today. A change to the software tells you what it will try on a new proof. We did not rerun the thirteen manuscripts with 1.0.0. **No specific historical finding should be assumed fixed by the software.** Each register gives the limits of the relevant check. Where a record gives no evidence of a fix, its status is unconfirmed.
+A repair in a manuscript tells you what to read today. A change to the software tells you what it will try on a new proof. We did not rerun these manuscripts with 1.0.0. **No specific historical finding should be assumed fixed by the software.** Each register gives the limits of the relevant check. Where a record gives no evidence of a fix, its status is unconfirmed.
 
-| Problem | What the candidate does | What still requires judgment |
+| Problem | What 1.0.0 does | What still requires judgment |
 | --- | --- | --- |
 | An outline skips the decisive calculation or changes notation | The [writing brief](https://github.com/lpkralv/lean-exposition/blob/c3160ab/prompts/tasks/writing-brief.md) asks the writer to work a hard step and keep its notation. This is writing guidance. | A reader must decide whether the calculation explains the proof. |
 | An explanation adds a false claim, drops a hypothesis or overstates a bound | The [claim check](https://github.com/lpkralv/lean-exposition/blob/c3160ab/src/engine/claimcheck.py) asks readers to test claims against evidence. The [rewrite guard](https://github.com/lpkralv/lean-exposition/blob/c3160ab/src/engine/rewrite_guard.py) checks protected material. | The guard can reject a damaged display. It cannot prove that the prose beside it is true. |
@@ -17,6 +17,6 @@ A repair in a manuscript tells you what to read today. A change to the software 
 
 The registers preserve historical finding numbers where available. Line numbers belong to the draft under review. Several readers can flag the same sentence. A flagged claim can turn out to be right. Counts of findings therefore cannot rank papers by accuracy. The records include the reasons for declining suggestions where a decision survives.
 
-The earlier papers have consolidated findings and revision decisions. The automatic tensor runs have additional diagnostic inventories. Those inventories summarize recorded objections, including repeated ones. They omit raw conversations and machine-specific paths. A final pass applies only to its own stage and draft. No issue list can establish the absence of undiscovered errors.
+The VP series records distinguish repairs from missing evidence and separate the retired rewrite from the series. The earlier papers have consolidated findings and revision decisions. The automatic tensor runs have additional diagnostic inventories. Those inventories summarize recorded objections, including repeated ones. They omit raw conversations and machine-specific paths. A final pass applies only to its own stage and draft. No issue list can establish the absence of undiscovered errors.
 
 [Return to the papers](README.md)
