@@ -1,5 +1,7 @@
 # Statements shared by the four proofs
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The FrontierMath Erdős archive credits OpenAI’s GPT-6 Astra with the Lean proofs of problem 126. Quotations and line numbers refer to the drafts under review.
+
 Selected checks and revision notes for Version 2. The original review used AI readers.
 
 Source lines refer to the three linked Version 2 papers. Target lines refer to the statement payload in [paper.md](paper.md). Both ranges are inclusive. Headings and new mathematical prose sit outside the preserved blocks. All 40 payloads retain their source bytes, including the notation and historical attribution in the fifth-root blocks. Part IV restates its results and has its own Lean concordance.

@@ -1,6 +1,8 @@
 # Short sums of distinct divisors of factorials
 
-An exposition of a Lean proof by vinnor. Louis P. Slothouber (initiator). Version 2, revised 1 December 2026.
+> **Exposition only.** The Lean proof is by vinnor. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
+Version 2, revised 1 December 2026.
 
 > AI models automatically generated, revised and reviewed this exposition from the Lean proof. No human has checked the mathematics in this exposition. The project deliberately excluded vinnor's Hexagon manuscript and repository proof notes from the models' reading.
 
@@ -445,7 +447,7 @@ The binary comparison in Proposition 9 is related to Wyner and Ziv's binary lemm
 
 The Lean proof is by vinnor. The original exposition credits AI assistance on that proof. The proof is pinned at commit `92de2ab5d5025fc5bb20edaa04705f958e517d11`, release v1.0.0, 27 November 2026, with Lean and Mathlib 4.36.0. The main declaration is `Erdos18.erdos18_alpha3_loglog1` in `Erdos18/PrimeFieldMain.lean`. [Release][Release] · [Main declaration][Root] · [Fact-check](FACTCHECK.md#provenance-and-open-checks)
 
-Louis P. Slothouber initiated the project. This note demonstrates automatic generation of an exposition from a Lean proof. The project archive records GPT-6.1 Terra, GPT-6.2 Astra and GPT-6.2 Sol as the models configured for the original run. [Revision record](REVISION-LOG.md) · [Email corrections](mailto:lpslot@me.com)
+Louis P. Slothouber initiated the exposition project. This note demonstrates automatic generation of an exposition from a Lean proof. The project archive records GPT-6.1 Terra, GPT-6.2 Astra and GPT-6.2 Sol as the models configured for the original run. [Revision record](REVISION-LOG.md) · [Email corrections](mailto:lpslot@me.com)
 
 ### Vinnor's accounts
 

@@ -1,5 +1,7 @@
 # Which problems does Lean Exposition address?
 
+> **Exposition only.** Credit for the results, proofs and Lean formalizations belongs to the authors and projects cited in each paper. An error in an explanation need not be present in the source. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 This comparison uses the [Lean Exposition 1.0.0 snapshot, c3160ab](https://github.com/lpkralv/lean-exposition/tree/c3160ab88f211a71f275547e837fd05316e53b9e). All examples here predate that snapshot, including the six VP ≠ VNP companions and the retired draft. The numbers 2 and 4 through 7 identify manuscripts. None identifies a plugin release.
 
 A repair in a manuscript tells you what to read today. A change to the software tells you what it will try on a new proof. We did not rerun these manuscripts with 1.0.0. **No specific historical finding should be assumed fixed by the software.** Each register gives the limits of the relevant check. Where a record gives no evidence of a fix, its status is unconfirmed.

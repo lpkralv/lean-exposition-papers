@@ -1,5 +1,7 @@
 # Erdős 18 · Version 2
 
+> **Exposition only.** The Lean proof is by vinnor. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** The Vose journal record establishes bibliographic details. The account relies on later literature for the earlier bound. Keep the qualification when citing it. The final revision received targeted checks. A full repeat of the review panel is undocumented.
 
 [Read the paper](exposition.md) · [Known issues and corrections](ISSUES.md) · [Review decisions](REVIEW.md)

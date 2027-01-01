@@ -1,5 +1,7 @@
 # VP ≠ VNP over every field
 
+> **Exposition only.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 These six companions explain selected arguments from Claude (Anthropic), [*VP ≠ VNP over every field*, formal-math at db8472ee](https://github.com/anthropics/formal-math/tree/db8472ee0fe3ebea21765160a6e3a04f5eaba4c5/vp-vnp). The subject is algebraic circuit complexity. The Boolean P versus NP problem is separate. The papers leave parts of the source proof to the reader.
 
 **All six were written before Lean Exposition 1.0.0.** The front matter describes the intended series. “Published together” refers to the collection. Each guide identifies the actual manuscript and its review history. The original review files sometimes use different revision numbers from the title pages. No final mathematical clearance for this entire set is claimed.

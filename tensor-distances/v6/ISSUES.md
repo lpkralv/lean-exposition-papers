@@ -1,6 +1,8 @@
 # Version 6 · Wire prices
 
-**The [latest revision](paper.md) passed local checks only.** The formal review remains on hold. It examined an earlier manuscript with SHA-256 `05c88530901043d3a6c1d19217af53f6028cd3edff5f33fbfea83d73c772f6b6`. The copy here begins `ec146d64`. Finding numbers in the [formal register](REVIEW.md) refer to that earlier text.
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
+**The [latest revision](paper.md) passed local checks only.** The formal review remains on hold. It examined an earlier manuscript with SHA-256 `05c88530901043d3a6c1d19217af53f6028cd3edff5f33fbfea83d73c772f6b6`. The copy before the attribution edit begins `ec146d64`. Finding numbers in the [formal register](REVIEW.md) refer to that earlier text.
 
 ## How the paper was made
 
@@ -30,4 +32,4 @@ The outline now works through the crossing and midpoint calculation. The crossin
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `ec146d645fdf99164670fe04c30c3ed1d1245c953c62b5914dca94a2d324b2b2`.
+SHA-256 of the reading copy is `276df01f92374e61ef4a8e764d0b84fa336498d5cb942537d98c5b10cd361c13`.

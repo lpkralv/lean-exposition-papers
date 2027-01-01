@@ -1,5 +1,7 @@
 # Lean Exposition Papers
 
+> **Exposition only.** Credit for the results, proofs and Lean formalizations belongs to the authors and projects cited in each paper. An error in an explanation need not be present in the source. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 This repository holds 19 expositions of theorems proved in Lean 4 and one retired draft. Each paper explains a formal proof to a reader who knows the mathematics and does not read Lean. AI models wrote and reviewed the papers during the development of [Lean Exposition](https://github.com/lpkralv/lean-exposition#readme), a plugin for Claude Code and Codex. **Every paper here predates Lean Exposition 1.0.0, and none has had human peer review.**
 
 **[See the ranked list of 19 papers and one retired draft](#how-to-read-the-ranking).** The ranking weighs completeness and evidence of correctness. The most serious unresolved problems come last. The VP ≠ VNP companions are ranked with the rest. Tensor Version 5, which contains three known incorrect explanations, is at rank 19. The retired VP ≠ VNP rewrite is at rank 20.
@@ -44,7 +46,7 @@ These nine Version 2 papers went through mathematical and editorial review follo
 | 14 | [VP ≠ VNP · Poincaré inequality for prices](vp-vnp/poincare/README.md) | Revision 5 fixes the dependency and proof-route errors. The extension to all heights is argued in prose. Source verification remains incomplete. | [Coverage and repairs](vp-vnp/poincare/ISSUES.md) |
 | 15 | [VP ≠ VNP · thin trees](vp-vnp/thin-trees/README.md) | Following one word makes the routing argument unusually accessible. Three mathematical repairs await a final check, and most external citation rows remain unverified. | [Conditions and sources](vp-vnp/thin-trees/ISSUES.md) |
 | 16 | [VP ≠ VNP · contracting case](vp-vnp/contracting/README.md) | The revision addresses four mathematical problems, including the common threshold and the size bound. The combined argument still needs scrutiny. | [Repairs and scope](vp-vnp/contracting/ISSUES.md) |
-| 17 | [Tensor distances · Version 7](tensor-distances/v7/README.md) | Internal checks passed. Two steps need fuller explanations, credits are unfinished and no independent publication review is recorded. | [Benchmark limits](tensor-distances/v7/ISSUES.md) |
+| 17 | [Tensor distances · Version 7](tensor-distances/v7/README.md) | Internal checks passed. Two steps need fuller explanations and no independent publication review is recorded. | [Benchmark limits](tensor-distances/v7/ISSUES.md) |
 | 18 | [Tensor distances · Version 6](tensor-distances/v6/README.md) | Technical review stopped on an earlier draft. Only local checks cover the latest repairs. The remaining proof and source questions are listed alongside the paper. | [Open review](tensor-distances/v6/ISSUES.md) |
 
 ## 19–20 · Read the warnings first
@@ -81,7 +83,7 @@ Each remainder is at most the original entry and strictly less than its modulus.
 - **Final copies were not fully reviewed again.** The papers at ranks 1 to 9 received targeted checks after revision, with no recorded repeat of the full review panel. For several later papers the recorded review read an earlier draft than the copy here.
 - **Known errors remain in the posted text.** [Tensor Version 5](tensor-distances/v5/ISSUES.md) keeps three incorrect explanations so that readers can see what passed the automatic check of the time. The [retired rewrite](vp-vnp/flat-lower-attempt/ISSUES.md) stopped with findings unresolved.
 - **Some sources could not be retrieved or confirmed.** The notes mark attributions that rest on secondary sources or on a project record.
-- **Credits are incomplete in two papers.** Tensor Version 5 omits its credits line. Version 7 carries a pending notice.
+- **Attribution changed after generation.** Tensor Version 5 lacked a credit line and Version 7 left one pending. The reading copies now identify the source and scope of the exposition. The historical reviews predate these edits.
 - **Provenance is incomplete for early runs.** Their software has no recoverable version number. Several guides identify a run or revision and name no writer model.
 - **Nothing here was rerun with 1.0.0.** No test shows that the released skill would improve a particular paper.
 
@@ -89,7 +91,7 @@ Some historical notes call 1.0.0 a release candidate because they were written b
 
 ## How the papers were made
 
-Louis P. Slothouber started the project and publishes this collection. The theorems and formal proofs belong to the authors and projects credited in each paper. The expositions are separate texts. Claude and OpenAI models drafted, revised and reviewed them.
+Louis P. Slothouber initiated the exposition project and publishes this collection. The theorems and formal proofs belong to the authors and projects credited in each paper. The expositions are separate texts. Claude and OpenAI models drafted, revised and reviewed them.
 
 For a typical single-proof run, scripts traced the theorem’s dependencies through the Lean project. A model writer used this material to explain the strategy, the role of each lemma and the steps of the proof. Some runs deliberately excluded earlier expositions from the writer’s materials. Model readers compared claims with Lean, assessed the exposition or tried to follow the argument without seeing the formal source. The checks varied by run.
 
@@ -114,7 +116,7 @@ The tensor papers all ask whether certain prices assigned to wires can realize a
 | [Version 4](tensor-distances/v4/README.md) | A Claude Fable 5.2 writer applied a new strategy prompt to Version 3 by hand. | The worked calculation is a good place to learn the idea. Matching the formulas to Version 3 left new connecting prose to check. After two rounds of corrections, the third accuracy pass found no new errors. |
 | [Version 5](tensor-distances/v5/README.md) | First automatic run in the comparison, revision `05557ab`, 47 calls. | The draft check passed. Later readers found three errors. For example, equal energy alone does not ensure equal word sizes. [Read the corrections first.](tensor-distances/v5/ISSUES.md) |
 | [Version 6](tensor-distances/v6/README.md) | Revision `bb4e496`, 61 calls in the generation run, followed by editorial changes through `937b719`. | The revised outline works through the crossing. The technical review concerned an earlier copy. The final edits have local checks only. |
-| [Version 7](tensor-distances/v7/README.md) | A fresh benchmark with the checks from `d6d174a`, 56 calls over 4 hours 36 minutes. | A check rejected a proposed edit that changed a displayed identity. The benchmark passed, but two transitions still need explanation and the credits are incomplete. |
+| [Version 7](tensor-distances/v7/README.md) | A fresh benchmark with the checks from `d6d174a`, 56 calls over 4 hours 36 minutes. | A check rejected a proposed edit that changed a displayed identity. The benchmark passed, but two transitions still need explanation. |
 
 Version 4 is a useful starting point for the mathematics even though it ranks below papers with more complete technical reviews. The [side-by-side guide](tensor-distances/README.md) explains why the reader comparisons did not establish an overall winner.
 

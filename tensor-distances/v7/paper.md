@@ -1,8 +1,6 @@
-## About this document
-
-Credits pending owner review.
-
 # A dichotomy for tensor spectral distances
+
+> **Exposition only.** The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Comparisons with earlier work concern the source argument and make no claim of priority. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
 
 Strassen’s asymptotic spectrum tests asymptotic tensor restriction by spectral points, as described by Christandl–Vrana–Zuiddam (2023), §§1.1–1.2 [1]. Flattening ranks give basic examples, including the three gauge points in order three, as discussed by Alman–Li–Pratt (2026), §1 [2]. Christandl–Vrana–Zuiddam (2023), §§3.1 and 3.4 [1] construct spectral points from entropy over the complex numbers. Alman–Li–Pratt (2026), Theorem 1.1 and Corollary 8.7 [2] show that upper support functionals on the edges of the parameter triangle give spectral points for order-three tensors over arbitrary fields. Vrana–Zuiddam (2026), Theorems 1.1 and 3.1 [3] show that the spectrum of complex tensors of any fixed order at least two is path-connected.
 

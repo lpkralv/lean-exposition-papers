@@ -1,8 +1,10 @@
 # Erdős problem 126: at least √((n − 2)/3) distinct prime divisors among the pairwise sums of n distinct non-negative integers (n ≥ 2)
 
-Version 2, 27 November 2026. Initiated by Louis P. Slothouber.
+> **Exposition only.** The FrontierMath Erdős archive credits OpenAI’s GPT-6 Astra with the Lean proofs of problem 126. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
 
-> **About this document.** AI models drafted, reviewed and revised this exposition from a Lean proof. Lean has checked the formal proof (Section 13). The exposition has had AI review only. Louis P. Slothouber initiated the work and chose to release it as an example of automatic exposition written without reading the human accounts. Skipping those accounts was a deliberate condition of the method. Readers interested in the problem should read the human papers, starting with the benchmark paper cited below.
+Version 2, 27 November 2026.
+
+> **About this document.** AI models drafted, reviewed and revised this exposition from a Lean proof. Lean has checked the formal proof (Section 13). The exposition has had AI review only. Louis P. Slothouber initiated this exposition and chose to release it as an example of automatic exposition written without reading the human accounts. Skipping those accounts was a deliberate condition of the method. Readers interested in the problem should read the human papers, starting with the benchmark paper cited below.
 
 ## Abstract
 

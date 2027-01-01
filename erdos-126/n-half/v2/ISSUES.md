@@ -1,5 +1,7 @@
 # Erdős 126 · square-root bound · Version 2
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The FrontierMath Erdős archive credits OpenAI’s GPT-6 Astra with the Lean proofs of problem 126. Quotations and line numbers refer to the drafts under review.
+
 [Read the paper](exposition.md) · [Findings and decisions](REVIEW.md) · [Skill comparison](../../../SKILL-COMPARISON.md)
 
 ## How the paper was made
@@ -31,4 +33,4 @@ See the [selected source checks](FACTCHECK.md).
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `686e5f8b9e5c4193cd14b3047efeec0c1eb674fa00acaeea99e453feb2d21fd6`.
+SHA-256 of the reading copy is `65842fc106526c72f886a2ff884f31a56c18ad4c39b2716803bfc2de3d5c1969`.

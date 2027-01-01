@@ -1,8 +1,10 @@
 # Erdős problem #126 and the fifth-root lower bound on the number of sum primes
 
-Louis P. Slothouber (initiator). Version 2, round 2, 28 November 2026.
+> **Exposition only.** The FrontierMath Erdős archive credits OpenAI’s GPT-6 Astra with the Lean proofs of problem 126. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
 
-> AI models wrote, revised and reviewed this exposition from the Lean proof. No human wrote or checked the text. Louis P. Slothouber initiated the project. The deliberate reading condition excluded two existing accounts. [Thomas F. Bloom's informal account on erdosproblems.com/126][bloom] · [Tom Adamczewski and Thomas F. Bloom's Epoch AI paper, *FrontierMath Erdős*, arXiv:2609.25050][ab]
+Version 2, round 2, 28 November 2026.
+
+> AI models wrote, revised and reviewed this exposition from the Lean proof. No human wrote or checked the text. Louis P. Slothouber initiated the exposition project. The deliberate reading condition excluded two existing accounts. [Thomas F. Bloom's informal account on erdosproblems.com/126][bloom] · [Tom Adamczewski and Thomas F. Bloom's Epoch AI paper, *FrontierMath Erdős*, arXiv:2609.25050][ab]
 
 ## Abstract
 

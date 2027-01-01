@@ -1,5 +1,7 @@
 # Field alternative · revision 9 findings and revision 10 decisions
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 [Current issues](ISSUES.md) · [Later checks](REVIEW.md)
 
 These 238 records include duplicates and aggregate findings. Locations refer to the earlier manuscript and its build evidence. The four mathematical flags concerned two applications, the E.5 saving and cover cost and the K.6 output exponent and minimum scale. The editors revised both. The theorem and its proof retained their revision 9 statements.

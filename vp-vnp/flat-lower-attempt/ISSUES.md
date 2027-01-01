@@ -1,5 +1,7 @@
 # Retired rewrite of the flat lower bound · known issues
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 **Retired draft. The 37 findings were recorded before reversions. The text still calls itself Version 2. Use the series edition as the companion to the rate paper.**
 
 The repair answered 17 obligations. A subsequent check reported 25 failures and 12 unknowns. Thirty findings were inherited, two came from regenerated author names and five arose in four edits that were reversed. The false claim about missing coverage was removed. The evidence records 21 covered intervals totalling 382 lines, not coverage of every line. The rulings refer to an earlier digest. Source uncertainty, regenerated bibliography entries and the missing final check remain unresolved. These 37 rows describe a checkpoint, not a count of surviving errors.
@@ -12,4 +14,4 @@ Lean Exposition 1.0.0 asks readers to test claims and hypotheses, check source s
 
 Historical references to a release, companion links, logs and working files concern the original series. This collection includes reading copies and review notes. No human peer review or full final panel on these exact bytes is claimed.
 
-Reading copy SHA-256 `f178f1a74cd1228962caff45a9724007313632b6067698c6dfe2cf5b598d0194`.
+Reading copy SHA-256 `9807ce910ca6b67c30d49e3d17a35383b909915fa81a11f133dae1b63f0b83ce`.

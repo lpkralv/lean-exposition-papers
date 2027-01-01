@@ -1,5 +1,7 @@
 # Version 6 · Wire prices
 
+> **Exposition only.** The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** Formal review stopped on an earlier draft. Only local checks cover the latest edits. Blind readers split on an earlier revision. No comparison establishes parity with Version 4 for this copy.
 
 [Read the paper](paper.md) · [Known issues and corrections](ISSUES.md) · [Compare the four accounts](../README.md)

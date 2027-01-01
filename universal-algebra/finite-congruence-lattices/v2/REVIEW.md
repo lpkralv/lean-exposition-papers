@@ -1,5 +1,7 @@
 # Finite congruence lattices · Review history
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The graph criterion restates a classical closure theorem. An OpenAI model produced the Lean proof released in `openai/math`. Quotations and line numbers refer to the drafts under review.
+
 [Production and open issues](ISSUES.md)
 
 ## First review

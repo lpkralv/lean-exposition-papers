@@ -1,5 +1,7 @@
 # Every field is flat or contracting · review record
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 [Current status](ISSUES.md) · [Reading guide](README.md)
 
 The excerpts below record AI reviews and editorial decisions. File and line references identify the drafts under review.

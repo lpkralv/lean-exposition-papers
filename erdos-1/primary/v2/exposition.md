@@ -1,8 +1,10 @@
 # Erdős problem 1: sets with distinct subset sums whose largest element is below ε·2^n
 
-Version 2, 28 November 2026. Initiated by Louis P. Slothouber.
+> **Exposition only.** The FrontierMath Erdős project credits OpenAI’s GPT-6 Astra with the disproof in Lean. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
 
-> **About this document.** An automated process generated this exposition from a Lean proof, and AI models reviewed and revised it. No human has checked the text. Louis P. Slothouber initiated the work and releases it as an example of automatic exposition. The formal proof is pinned at commit 4b1b079a [Repository]. Section 13 points to other accounts of the disproof.
+Version 2, 28 November 2026.
+
+> **About this document.** An automated process generated this exposition from a Lean proof, and AI models reviewed and revised it. No human has checked the text. Louis P. Slothouber initiated this exposition and releases it as an example of automatic exposition. The formal proof is pinned at commit 4b1b079a [Repository]. Section 13 points to other accounts of the disproof.
 
 ## Abstract
 

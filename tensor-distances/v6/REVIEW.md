@@ -1,8 +1,10 @@
 # Version 6 · Formal review of the earlier draft
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 [Latest revision and remaining work](ISSUES.md)
 
-This register concerns the manuscript beginning `05c88530`. The current copy begins `ec146d64`. Review decisions and draft lines below belong to the first of these. The later local check located changes for review. It could not decide whether they were sufficient.
+This register concerns the manuscript beginning `05c88530`. The later copy before the attribution edit begins `ec146d64`. Review decisions and draft lines below belong to the first of these. The later local check located changes for review. It could not decide whether they were sufficient.
 
 ## Grouped decisions
 

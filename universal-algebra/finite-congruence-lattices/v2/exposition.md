@@ -1,6 +1,8 @@
 # The finite congruence lattice graph criterion
 
-Louis P. Slothouber (initiator). Version 2, 29 November 2026.
+> **Exposition only.** The graph criterion restates a classical closure theorem. An OpenAI model produced the Lean proof released in `openai/math`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
+Version 2, 29 November 2026.
 
 ## Abstract
 

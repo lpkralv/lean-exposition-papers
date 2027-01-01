@@ -1,5 +1,7 @@
 # A conditional circuit lower bound from Euclidean wire exponents
 
+> **Exposition only.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** Flatness is a hypothesis. The source reports no known flat field. This particular bound is a related result outside the main dependency chain. Use the rate paper for the bound on that chain.
 
 [Read the paper](paper.md) · [Known issues and corrections](ISSUES.md) · [Series guide](../README.md)

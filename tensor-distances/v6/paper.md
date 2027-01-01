@@ -1,5 +1,7 @@
 # Wire prices: a Euclidean or contracting alternative
 
+> **Exposition only.** The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Comparisons with earlier work concern the source argument and make no claim of priority. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 A spectral point assigns a multiplicative cost to a tensor network. Applying it to a wire and taking a logarithm turns that cost into a pseudometric distance between two legs. Tables of such distances, their nonnegative multiples and their limits are called prices here, and the question is which geometries prices can realize. The answer is an alternative that holds over every tensor field. Either every finite Euclidean configuration is a price, or the prices on one binary rank graph, with adjacency defined by rank-one differences, satisfy a uniform strict improvement of a root-mean-square distance bound that all prices obey.
 
 The first part puts each price table inside a complete metric space whose distance is still a price. The construction uses two ways to route the same crossing of tensor wires. An integral decomposition controls the two routings of one crossing coefficient by a shared quadratic budget. This gives the quadratic bound needed for the squared midpoint inequality.
@@ -588,7 +590,7 @@ To see why the coefficient of Proposition 2 is the right one, choose \(p,q\) poi
 
 
 
-The two copies of the lattice will sample the two half-fans \(x_+\to m\) and \(x_-\to m\) of Section 4 along the diagonal band. We prove the averaging statement for any two branches with the same-branch Lipschitz bound.
+The two copies of the lattice will sample the two half-fans \(x_+\to m\) and \(x_-\to m\) of Section 4 along the diagonal band. The argument proves the averaging statement for any two branches with the same-branch Lipschitz bound.
 
 > **Proposition 3.** Let \(d_n\), \(n\ge1\), be prices on \(\{+,-\}\times\mathbb Z^2\) with same-branch bounds \(d_n((\epsilon,P),(\epsilon,P+g))\le L_0\|g\|_1\) for all \(n,\epsilon,P,g\), for some \(L_0\ge0\). Fix a free ultrafilter on the positive integers for the limiting means. Let \(\langle\,\cdot\,\rangle\) be the ultralimit of uniform averages over both branches and the boxes \(0\le i<n^2,\ 0\le k<n\), where \(P=(i,k)\). Then
 > \[

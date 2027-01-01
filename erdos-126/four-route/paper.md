@@ -1,6 +1,6 @@
 # Four Lean proofs of Erdős problem #126
 
-**Author:** Automated Lean-exposition pipeline for Louis Slothouber’s Lean Exposition Results archive.
+> **Exposition only.** The FrontierMath Erdős archive credits OpenAI’s GPT-6 Astra with the Lean proofs of problem 126. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
 
 **Generation and review:** OpenAI GPT-6.2 Sol drafted and revised the text. GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra and Claude Fable 5.2 reviewed it. Claude Opus 5.5 coordinated the work. No human edited the text. Send error reports to <lpslot@me.com>.
 
@@ -1215,9 +1215,9 @@ Heath-Brown compares the prime divisibility of an interpolation determinant with
 - Plasma AI. *About Erdős Problems*, claim entries and library catalogue. [About][wiki-about] · [3 September claim][wiki-claim] · [Catalogue][wiki-digest] · [4 September claim][johnvictor]
 - Tom Adamczewski. Lean archive for Erdős problem #126, with GPT-6 Astra's four resolution modules. [Pinned archive][archive]
 - Google DeepMind. Formal Conjectures, Erdős problem #126. [Pinned Lean statement][fc]
-- Louis P. Slothouber (initiator). *Erdős problem 126: at least √((n − 2)/3) distinct prime divisors among the pairwise sums of n distinct non-negative integers (n ≥ 2)*. Lean Exposition Results, version 2, 27 November 2026. [Square-root release][half-v2]
-- Louis P. Slothouber (initiator). *Erdős problem #126: the primes dividing the pairwise sums of n integers*. Lean Exposition Results, version 2, 27 November 2026. [Eighth-root release][eighth-v2]
-- Louis P. Slothouber (initiator). *Erdős problem #126 and the fifth-root lower bound on the number of sum primes*. Lean Exposition Results, version 2, round 2, 28 November 2026. [Fifth-root release][fifth-v2]
+- Louis P. Slothouber (exposition initiator). *Erdős problem 126: at least √((n − 2)/3) distinct prime divisors among the pairwise sums of n distinct non-negative integers (n ≥ 2)*. Lean Exposition Results, version 2, 27 November 2026. [Square-root release][half-v2]
+- Louis P. Slothouber (exposition initiator). *Erdős problem #126: the primes dividing the pairwise sums of n integers*. Lean Exposition Results, version 2, 27 November 2026. [Eighth-root release][eighth-v2]
+- Louis P. Slothouber (exposition initiator). *Erdős problem #126 and the fifth-root lower bound on the number of sum primes*. Lean Exposition Results, version 2, round 2, 28 November 2026. [Fifth-root release][fifth-v2]
 
 ### Number theory and sieve methods
 

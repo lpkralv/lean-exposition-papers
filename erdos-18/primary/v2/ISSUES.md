@@ -1,5 +1,7 @@
 # Erdős 18 · Version 2
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The Lean proof is by vinnor. Quotations and line numbers refer to the drafts under review.
+
 [Read the paper](exposition.md) · [Findings and decisions](REVIEW.md) · [Skill comparison](../../../SKILL-COMPARISON.md)
 
 ## How the paper was made
@@ -31,4 +33,4 @@ See the [selected source checks](FACTCHECK.md).
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `d3254a1bf013e1cf8b6bede2bc356f04c3780ba37d63e40f9f744403da004357`.
+SHA-256 of the reading copy is `b7769fa893237208b172dfdd37e287dba98ca4bc8bcec0f34f70dea7abd3c440`.

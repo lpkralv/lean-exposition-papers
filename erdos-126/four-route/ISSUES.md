@@ -1,5 +1,7 @@
 # Erdős 126 · four proofs · Version 2
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The FrontierMath Erdős archive credits OpenAI’s GPT-6 Astra with the Lean proofs of problem 126. Quotations and line numbers refer to the drafts under review.
+
 [Read the paper](paper.md) · [Findings and decisions](REVIEW.md) · [Skill comparison](../../SKILL-COMPARISON.md)
 
 ## How the paper was made
@@ -31,4 +33,4 @@ See the [reuse ledger](REUSE.md) and [source checks](FACTCHECK.md). The candidat
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `4e843e8f4ca2236f02ac8cb35719b37c1f51081440326b52355caf6fe0332fe8`.
+SHA-256 of the reading copy is `ca8d6632e94393a1fe3cd5ff2f2c591f00e4e029e3a63848a67a86d704becd57`.

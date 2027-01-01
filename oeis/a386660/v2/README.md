@@ -1,5 +1,7 @@
 # OEIS A386660 · Version 2
 
+> **Exposition only.** Paul D. Hanna posed the question. Claude Opus 4.8 proved the limit in Lean in Epoch AI’s OEIS Open benchmark. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** The raw source host failed during one comparison. The record distinguishes the web view, the verifier’s digest and the numerical replay. Replaying the example does not verify the limiting argument. The final revision received targeted checks. A full repeat of the review panel is undocumented.
 
 [Read the paper](exposition.md) · [Known issues and corrections](ISSUES.md) · [Review decisions](REVIEW.md)

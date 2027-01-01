@@ -1,5 +1,7 @@
 # Erdős problem #74 and the four-colour proof
 
+> **Exposition only.** The FrontierMath Erdős project credits OpenAI’s GPT-6 Astra with the disproof in Lean. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 ## Abstract
 
 This automatically generated exposition explains the Lean-checked disproof of Erdős problem #74 that GPT-6 Astra found in an autonomous run of the FrontierMath Erdős benchmark. Erdős, Hajnal and Szemerédi asked whether, for every prescribed divergent edge-deletion budget for making finite subgraphs bipartite, there exists a graph of infinite chromatic number that meets it. The graph may depend on the budget. The primary Lean proof gives a single nondecreasing budget \(f(n)\to\infty\) such that a graph is four-colourable if each of its \(n\)-vertex subgraphs can be made bipartite by deleting at most \(f(n)\) edges. In a finite counterexample, the constant stretches of the budget force two selected sizes to have the same maximum defect among subgraphs up to those sizes. That equality lets the proof replace any finite counterexample by one that still requires more than four colours and has a smaller total deletion cost. The benchmark paper also reports a three-colour guarantee. For the four-colour proof's budget, the exposition derives \(f(n)\sim 2\sqrt{\log\log n/\log\log\log n}\).†

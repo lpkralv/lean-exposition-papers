@@ -1,5 +1,7 @@
 # Version 5 · A flatness alternative for tensor prices
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 **Three corrections apply to the [saved paper](paper.md).** They concern the explanations outside the proofs. The paper preserves the original wording so a reader can see what passed the automatic checks.
 
 1. **Outline, lines 68–72.** Reflection needs equal word sizes as well as equal energies within each pair. Require the size and energy of a to agree with those of c, and those of b with those of d. Equal energy alone permits different list lengths.
@@ -8,7 +10,7 @@
 
 ## How the paper was made
 
-The automatic pipeline at revision `05557ab` ran on 24 December 2026. It made 47 model calls and passed its internal proof check in round four. The saved copy omits the credits line. The run stopped before release review. Astra found no lost proof or changed theorem in the subsequent comparison with the formal source.
+The automatic pipeline at revision `05557ab` ran on 24 December 2026. It made 47 model calls and passed its internal proof check in round four. The original draft omitted the credits line. The reading copy identifies the source and the role of the exposition project. The run stopped before release review. Astra found no lost proof or changed theorem in the subsequent comparison with the formal source.
 
 ## Other issues and later evidence
 
@@ -29,4 +31,4 @@ The automatic pipeline at revision `05557ab` ran on 24 December 2026. It made 47
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `417fa0bb1c9609fb46ccf0947c6c26208918da7bc812eb7330d47702611f5b58`.
+SHA-256 of the reading copy is `e2b5bb10354e6015691496602fad1b6f93e9a74fa061f1546450115f02b3c1c7`.

@@ -1,5 +1,7 @@
 # A Poincaré inequality for prices
 
+> **Exposition only.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** The earlier review found a false dependency claim about cuts and an incorrect list of proof routes. Revision 5 corrects both. The formal height restriction matters. The all-height extension is proved in prose. The source-verification hold and final review remain unconfirmed.
 
 [Read the paper](paper.md) · [Known issues and corrections](ISSUES.md) · [Series guide](../README.md)

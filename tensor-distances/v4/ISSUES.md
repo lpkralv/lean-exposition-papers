@@ -1,5 +1,7 @@
 # Version 4 · Flatness or contraction over an arbitrary field
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 [Read the paper](paper.md) · [Accuracy findings by round](ACCURACY.md) · [Skill comparison](../../SKILL-COMPARISON.md)
 
 ## How the paper was made
@@ -23,4 +25,4 @@ On 23 December 2026, Claude Fable 5.2 used the strategy material and the new rew
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `ecd9f4bcab40caefe8d456c97fba902d10f6db6f337543352d9ba4758cdf3966`.
+SHA-256 of the reading copy is `cc1b4a403ca5e3d569c842a890ef2813e4ca6bc7ded01a02e542fe135223758e`.

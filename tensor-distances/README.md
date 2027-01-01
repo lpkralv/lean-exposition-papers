@@ -1,5 +1,7 @@
 # One theorem, four explanations
 
+> **Exposition only.** The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 Over a fixed field, tensor evaluations assign prices to wires between pairs of parties. Can these prices realize every finite table of Euclidean distances? The theorem gives an alternative. If they cannot, a uniform improvement in a rank bound is available at some binary matrix size. All four manuscripts explain the same formal target, `Paper.thm_alt`.
 
 Try one question as you read. How can two different cuts through a crossing give a single inequality strong enough to control a midpoint? Follow one term through both cuts, then find where the proof uses the resulting bound.

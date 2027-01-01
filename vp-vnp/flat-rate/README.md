@@ -1,5 +1,7 @@
 # A conditional circuit lower bound from flatness
 
+> **Exposition only.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** This is the conditional rate estimate used on the flat branch. It does not exhibit a flat field. A reader who wants the circuit-to-tensor construction in detail should also read the flat lower-bound companion.
 
 [Read the paper](paper.md) · [Known issues and corrections](ISSUES.md) · [Series guide](../README.md)

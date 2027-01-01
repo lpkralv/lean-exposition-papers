@@ -1,5 +1,7 @@
 # Version 4 · Explanatory prose
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 [Return to the issue notes](ISSUES.md)
 
 These passages were flagged by the accuracy reader. The coordinates and descriptions refer to the draft under examination. See the issue notes for later corrections and new citation evidence.

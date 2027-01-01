@@ -1,5 +1,7 @@
 # From a permanent circuit to a program that contradicts itself
 
+> **Exposition only.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** The earlier account mishandled the common threshold, an empty grid, the size bound and positivity of the exponent. Revision 5 addresses all four. The exclusion theorem alone does not certify every step of the permanent application.
 
 [Read the paper](paper.md) · [Known issues and corrections](ISSUES.md) · [Series guide](../README.md)

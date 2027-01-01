@@ -1,8 +1,10 @@
 # The limit of $a(n)^{1/n}$ for OEIS A386660
 
-Louis P. Slothouber (initiator). Version 2, 29 November 2026.
+> **Exposition only.** Paul D. Hanna posed the question. Claude Opus 4.8 proved the limit in Lean in Epoch AI’s OEIS Open benchmark. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
 
-> AI models automatically generated, revised and reviewed this exposition from the Lean proof. No human has checked the mathematics. Louis P. Slothouber initiated the project. The deliberate reading condition excluded two existing accounts, both written by GPT-5.6 Sol from the same Lean proof. This note is a GitHub-only example of the automatic exposition method. [OEIS Open, Appendix A.1, Table 1, p. 18][epoch-table] · [Run metadata, full proof][metadata]
+Version 2, 29 November 2026.
+
+> AI models automatically generated, revised and reviewed this exposition from the Lean proof. No human has checked the mathematics. Louis P. Slothouber initiated the exposition project. The deliberate reading condition excluded two existing accounts, both written by GPT-5.6 Sol from the same Lean proof. This note is a GitHub-only example of the automatic exposition method. [OEIS Open, Appendix A.1, Table 1, p. 18][epoch-table] · [Run metadata, full proof][metadata]
 
 ## Abstract
 

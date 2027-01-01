@@ -1,5 +1,7 @@
 # OEIS A386660 · Version 2
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. Paul D. Hanna posed the question. Claude Opus 4.8 proved the limit in Lean in Epoch AI’s OEIS Open benchmark. Quotations and line numbers refer to the drafts under review.
+
 [Read the paper](exposition.md) · [Findings and decisions](REVIEW.md) · [Skill comparison](../../../SKILL-COMPARISON.md)
 
 ## How the paper was made
@@ -31,4 +33,4 @@ See the [selected source checks](FACTCHECK.md).
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `91176f78f4ad04ecb8776951455be17ce66cdd9e35849e05504c5b723571bbb5`.
+SHA-256 of the reading copy is `26d9e3a25e31183e3bb74b18067875ef073826f0403e71102a3145ccf7ef939c`.

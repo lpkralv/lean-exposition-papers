@@ -1,5 +1,7 @@
 # Networks are sums of thin trees
 
+> **Exposition only.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** The earlier draft used the wrong injection domain and missed two parameter conditions. Revision 5 repairs these. The theorem assumes the laws. The upstream construction and downstream applications have separate verification requirements.
 
 [Read the paper](paper.md) · [Known issues and corrections](ISSUES.md) · [Series guide](../README.md)

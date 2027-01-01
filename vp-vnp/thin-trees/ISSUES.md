@@ -1,5 +1,7 @@
 # Networks are sums of thin trees · known issues
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 **The earlier draft used the wrong injection domain and missed two parameter conditions. Revision 5 repairs these. The theorem assumes the laws. The upstream construction and downstream applications have separate verification requirements.**
 
 The injection now concerns role copies at a party. The integer cap uses b ≤ c, and the same c bounds the header and payload before the next parameter is chosen. The recorded citation check verified only three of 36 rows including duplicates. The other rows are unresolved evidence, not 33 mathematical errors. The local build bundle is absent. The reading copy directs its evidence links to this note.
@@ -12,4 +14,4 @@ Lean Exposition 1.0.0 asks readers to test claims and hypotheses, check source s
 
 Historical references to a release, companion links, logs and working files concern the original series. This collection includes reading copies and review notes. No human peer review or full final panel on these exact bytes is claimed.
 
-Reading copy SHA-256 `b48da722cc6e183ea666f5134d2bbf6d49644c521de0981bb119a137479456ef`.
+Reading copy SHA-256 `6115c174fd2fa9a04d4fee1582c04f8b7d7501c96ab044532596db55635ce931`.

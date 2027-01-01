@@ -1,5 +1,7 @@
 # Provenance and checks
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The Lean proof is by vinnor. Quotations and line numbers refer to the drafts under review.
+
 Selected checks and revision notes for Version 2. The original review used AI readers.
 
 ## Provenance and open checks

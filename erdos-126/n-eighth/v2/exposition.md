@@ -1,10 +1,12 @@
 # Erdős problem #126: the primes dividing the pairwise sums of $n$ integers
 
+> **Exposition only.** The FrontierMath Erdős archive credits OpenAI’s GPT-6 Astra with the Lean proofs of problem 126. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 An automatically generated exposition of the Lean proof with exponent $1/8$
 
-Louis P. Slothouber (initiator). Version 2, 27 November 2026.
+Version 2, 27 November 2026.
 
-> An automated process generated this exposition from Lean, and AI models reviewed it. No human wrote, edited or checked it. Louis P. Slothouber started the project and decided to release the text in the GitHub results folder as an example of the method.
+> An automated process generated this exposition from Lean, and AI models reviewed it. No human wrote, edited or checked it. Louis P. Slothouber started the exposition project and decided to release the text in the GitHub results folder as an example of the method.
 
 ## Abstract
 

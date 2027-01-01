@@ -1,5 +1,7 @@
 # Erdős 1 · Review history
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The FrontierMath Erdős project credits OpenAI’s GPT-6 Astra with the disproof in Lean. Quotations and line numbers refer to the drafts under review.
+
 [Production and open issues](ISSUES.md)
 
 ## First review

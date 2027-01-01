@@ -1,5 +1,7 @@
 # Retired rewrite of the flat lower bound
 
+> **Retired draft.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** Retired draft. The 37 findings were recorded before reversions. The text still calls itself Version 2. Use the series edition as the companion to the rate paper.
 
 [Read the retired draft](paper.md) · [Known issues and corrections](ISSUES.md) · [Series guide](../README.md)

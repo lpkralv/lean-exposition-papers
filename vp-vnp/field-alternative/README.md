@@ -1,5 +1,7 @@
 # Every field is flat or contracting
 
+> **Exposition only.** The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition.
+
 **Before you read.** This short account takes geometric results from the source paper as inputs. The final check was a spot-check. It cannot certify all the upstream geometry or the downstream circuit application.
 
 [Read the paper](paper.pdf) · [TeX](paper.tex) · [Known issues and corrections](ISSUES.md) · [Series guide](../README.md)

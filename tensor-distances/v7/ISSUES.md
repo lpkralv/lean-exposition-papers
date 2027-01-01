@@ -1,8 +1,10 @@
 # Version 7 · A dichotomy for tensor spectral distances
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The result is Theorem D.2 (`Paper.thm_alt`). The source is Claude’s *VP ≠ VNP over every field* and its Lean formalization in Anthropic’s `formal-math` repository at `db8472ee`. Quotations and line numbers refer to the drafts under review.
+
 [Read the benchmark paper](paper.md) · [Run diagnostics](CHECKS.md) · [Skill comparison](../../SKILL-COMPARISON.md)
 
-**The credits line is unfinished.** The input lacked a provenance field, so the tool inserted a minimal notice. “Credits pending owner review” is part of the saved benchmark. No independent publication review is recorded for this manuscript.
+**The benchmark left attribution unfinished.** Its input lacked a provenance field. The reading copy replaces the placeholder with a source credit and identifies the role of the exposition project. No independent publication review is recorded for this manuscript.
 
 ## How the paper was made
 
@@ -17,7 +19,7 @@ The initial claim check flagged 47 claims as false and 63 as unsupported out of 
 - Explain why preserving the product of all old wires forces each nonnegative distance deficit to vanish.
 - Show the second use of exchange with the fixed matrix zero to establish equal rank-one lengths.
 - Astra preferred this account to Version 4 for strategy and connections. The second comparison, by Fable, timed out after 45 minutes and produced no verdict. No consensus follows.
-- The candidate has a preservation check of the kind demonstrated here and guidance to explain intermediate steps. It cannot ensure that a writer includes these two transitions. The publication editor still needs to resolve the credits and any remaining source warnings. A benchmark pass covers the benchmark alone.
+- The candidate has a preservation check of the kind demonstrated here and guidance to explain intermediate steps. It cannot ensure that a writer includes these two transitions. The publication editor still needs to resolve any remaining source warnings. A benchmark pass covers the benchmark alone.
 
 ## Does the 1.0.0 candidate address these issues?
 
@@ -31,4 +33,4 @@ The initial claim check flagged 47 claims as false and 63 as unsupported out of 
 
 ## Copy identifier
 
-SHA-256 of the reading copy is `a3163abe906d00d1f316eff38e35e625f206c2c0a37b2e7683cf6951d1353d8c`.
+SHA-256 of the reading copy is `c0c71eb4d1c438dbe3df60106a0122f8e6ae27fdd2e9f69a1c406c28add4d6e2`.

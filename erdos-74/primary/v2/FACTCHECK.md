@@ -1,5 +1,7 @@
 # Formal source and remaining questions
 
+> **Exposition record.** Louis P. Slothouber and the Lean Exposition project claim credit and responsibility only for the automatically generated exposition. The FrontierMath Erdős project credits OpenAI’s GPT-6 Astra with the disproof in Lean. Quotations and line numbers refer to the drafts under review.
+
 Selected checks and revision notes for Version 2. The original review used AI readers.
 
 ## Formal source and mathematical checks
